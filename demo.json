@@ -1,0 +1,441 @@
+[
+  {
+    "id": "064beeba1f01ff2c",
+    "identity_key": "064beeba1f01ff2c1c32a5b87a7fef494037da5ee306ff3f84df44aaed255b1e",
+    "name": "[DEMO] Hotel Ejemplo Cordillera",
+    "country": "PE",
+    "city": "Cusco",
+    "address": "Dirección ficticia · solo demostración",
+    "sector": "hotel",
+    "website": "https://example.com",
+    "website_status": "checked",
+    "socials": {
+      "instagram": "https://example.com/demo"
+    },
+    "social_status": "unknown",
+    "contacts": [
+      {
+        "kind": "email",
+        "value": "contacto@example.com",
+        "source": "https://example.com/demostracion/0",
+        "checked_at": "2026-12-22T22:14:10.360674+00:00",
+        "verification": "Publicado; entrega no verificada"
+      }
+    ],
+    "evidence": [
+      {
+        "kind": "business",
+        "url": "https://example.com/demostracion/0",
+        "label": "Fuente ficticia de demostración",
+        "excerpt": "Datos públicos asociados a [DEMO] Hotel Ejemplo Cordillera",
+        "checked_at": "2026-12-22T22:14:10.361029+00:00"
+      }
+    ],
+    "status": "approved",
+    "notes": "Negocio ficticio para demostrar la interfaz. No es un prospecto real.",
+    "size": "unknown",
+    "size_source": "",
+    "opening_date": "",
+    "opening_source": "",
+    "created_at": "2026-12-22T22:14:10.361034+00:00",
+    "updated_at": "2026-12-22T22:14:10.361036+00:00",
+    "research_notes": [],
+    "score": 78,
+    "coordinates": null,
+    "readiness": "Con contacto público",
+    "is_new_business": false,
+    "opportunity": "Explorar reservas y operación",
+    "recommendations": [
+      {
+        "id": "hotel",
+        "name": "HotelApp PMS",
+        "route": "/software-gestion-hotelera",
+        "description": "Reservas, recepción y operación hotelera. Validar requisitos locales.",
+        "url": "https://www.myfriendinc.com/software-gestion-hotelera",
+        "rationale": "Hipótesis por actividad y datos públicos; confirmar necesidad y presupuesto en conversación."
+      },
+      {
+        "id": "hotel_web",
+        "name": "Web para hoteles",
+        "route": "/servicios/diseno-web-hoteles",
+        "description": "Habitaciones y captación de reservas directas.",
+        "url": "https://www.myfriendinc.com/servicios/diseno-web-hoteles",
+        "rationale": "Hipótesis por actividad y datos públicos; confirmar necesidad y presupuesto en conversación."
+      }
+    ],
+    "proposal": {
+      "summary": "Reservas, recepción y operación hotelera. Validar requisitos locales.",
+      "questions": [
+        "¿Cómo reciben actualmente consultas o pedidos?",
+        "¿Qué proceso les gustaría mejorar y quién lo gestiona?",
+        "¿Tienen una web o sistema que no figure en estas fuentes?"
+      ],
+      "draft": "Hola, equipo de [DEMO] Hotel Ejemplo Cordillera. Soy de My Friend Inc. Vimos la información pública de [DEMO] Hotel Ejemplo Cordillera en Cusco. Trabajamos en hotelapp pms. ¿Tiene sentido conversar para conocer cómo lo gestionan hoy y evaluar si podemos ayudar? Gracias.",
+      "caveat": "Propuesta orientativa. No afirma problemas internos ni garantiza resultados. En Chile, validar requisitos tributarios e integraciones locales; no se ofrece SUNAT como solución chilena."
+    },
+    "missing": [
+      "Móvil público",
+      "Tamaño de empresa"
+    ]
+  },
+  {
+    "id": "cdd45f3bc5e23017",
+    "identity_key": "cdd45f3bc5e230179a38fa03695dd0e4946dc4eecfac290df44c5ba4e515776c",
+    "name": "[DEMO] Clínica Demo del Sur",
+    "country": "CL",
+    "city": "Santiago",
+    "address": "Dirección ficticia · solo demostración",
+    "sector": "health",
+    "website": "https://example.org",
+    "website_status": "checked",
+    "socials": {},
+    "social_status": "unknown",
+    "contacts": [
+      {
+        "kind": "email",
+        "value": "agenda@example.com",
+        "source": "https://example.com/demostracion/1",
+        "checked_at": "2026-12-22T22:14:10.361145+00:00",
+        "verification": "Publicado; entrega no verificada"
+      }
+    ],
+    "evidence": [
+      {
+        "kind": "business",
+        "url": "https://example.com/demostracion/1",
+        "label": "Fuente ficticia de demostración",
+        "excerpt": "Datos públicos asociados a [DEMO] Clínica Demo del Sur",
+        "checked_at": "2026-12-22T22:14:10.361156+00:00"
+      }
+    ],
+    "status": "review",
+    "notes": "Negocio ficticio para demostrar la interfaz. No es un prospecto real.",
+    "size": "unknown",
+    "size_source": "",
+    "opening_date": "",
+    "opening_source": "",
+    "created_at": "2026-12-22T22:14:10.361159+00:00",
+    "updated_at": "2026-12-22T22:14:10.361164+00:00",
+    "research_notes": [],
+    "score": 81,
+    "coordinates": null,
+    "readiness": "Con contacto público",
+    "is_new_business": false,
+    "opportunity": "Explorar agenda de citas",
+    "recommendations": [
+      {
+        "id": "appointments",
+        "name": "Citas y reservas",
+        "route": "/servicios/sistemas-citas",
+        "description": "Agenda y solicitudes de citas.",
+        "url": "https://www.myfriendinc.com/servicios/sistemas-citas",
+        "rationale": "Hipótesis por actividad y datos públicos; confirmar necesidad y presupuesto en conversación."
+      }
+    ],
+    "proposal": {
+      "summary": "Agenda y solicitudes de citas.",
+      "questions": [
+        "¿Cómo reciben actualmente consultas o pedidos?",
+        "¿Qué proceso les gustaría mejorar y quién lo gestiona?",
+        "¿Tienen una web o sistema que no figure en estas fuentes?"
+      ],
+      "draft": "Hola, equipo de [DEMO] Clínica Demo del Sur. Soy de My Friend Inc. Vimos la información pública de [DEMO] Clínica Demo del Sur en Santiago. Trabajamos en citas y reservas. ¿Tiene sentido conversar para conocer cómo lo gestionan hoy y evaluar si podemos ayudar? Gracias.",
+      "caveat": "Propuesta orientativa. No afirma problemas internos ni garantiza resultados. En Chile, validar requisitos tributarios e integraciones locales; no se ofrece SUNAT como solución chilena."
+    },
+    "missing": [
+      "Móvil público",
+      "Verificar redes",
+      "Tamaño de empresa"
+    ]
+  },
+  {
+    "id": "89ed7e1e40926b84",
+    "identity_key": "89ed7e1e40926b8405745cdf396bda49780b65bd75e036deeb0f49457af20e1e",
+    "name": "[DEMO] Distribuidora Ejemplo Norte",
+    "country": "PE",
+    "city": "Lima",
+    "address": "Dirección ficticia · solo demostración",
+    "sector": "retail",
+    "website": "",
+    "website_status": "unknown",
+    "socials": {},
+    "social_status": "unknown",
+    "contacts": [
+      {
+        "kind": "email",
+        "value": "ventas@example.com",
+        "source": "https://example.com/demostracion/2",
+        "checked_at": "2026-12-22T22:14:10.361220+00:00",
+        "verification": "Publicado; entrega no verificada"
+      }
+    ],
+    "evidence": [
+      {
+        "kind": "business",
+        "url": "https://example.com/demostracion/2",
+        "label": "Fuente ficticia de demostración",
+        "excerpt": "Datos públicos asociados a [DEMO] Distribuidora Ejemplo Norte",
+        "checked_at": "2026-12-22T22:14:10.361230+00:00"
+      }
+    ],
+    "status": "review",
+    "notes": "Negocio ficticio para demostrar la interfaz. No es un prospecto real.",
+    "size": "large",
+    "size_source": "https://example.com/demo",
+    "opening_date": "",
+    "opening_source": "",
+    "created_at": "2026-12-22T22:14:10.361232+00:00",
+    "updated_at": "2026-12-22T22:14:10.361234+00:00",
+    "research_notes": [],
+    "score": 67,
+    "coordinates": null,
+    "readiness": "Con contacto público",
+    "is_new_business": false,
+    "opportunity": "Sin web · confirmado por revisión",
+    "recommendations": [
+      {
+        "id": "ecommerce",
+        "name": "Tienda virtual",
+        "route": "/servicios/ecommerce",
+        "description": "Catálogo, pedidos y pagos según alcance.",
+        "url": "https://www.myfriendinc.com/servicios/ecommerce",
+        "rationale": "Hipótesis por actividad y datos públicos; confirmar necesidad y presupuesto en conversación."
+      },
+      {
+        "id": "erp",
+        "name": "Software de gestión",
+        "route": "/software-gestion-negocios-peru",
+        "description": "Ventas, inventario y operación. Adaptación por país sujeta a evaluación.",
+        "url": "https://www.myfriendinc.com/software-gestion-negocios-peru",
+        "rationale": "Hipótesis por actividad y datos públicos; confirmar necesidad y presupuesto en conversación."
+      }
+    ],
+    "proposal": {
+      "summary": "Catálogo, pedidos y pagos según alcance.",
+      "questions": [
+        "¿Cómo reciben actualmente consultas o pedidos?",
+        "¿Qué proceso les gustaría mejorar y quién lo gestiona?",
+        "¿Tienen una web o sistema que no figure en estas fuentes?"
+      ],
+      "draft": "Hola, equipo de [DEMO] Distribuidora Ejemplo Norte. Soy de My Friend Inc. Vimos la información pública de [DEMO] Distribuidora Ejemplo Norte en Lima. Trabajamos en tienda virtual. ¿Tiene sentido conversar para conocer cómo lo gestionan hoy y evaluar si podemos ayudar? Gracias.",
+      "caveat": "Propuesta orientativa. No afirma problemas internos ni garantiza resultados. En Chile, validar requisitos tributarios e integraciones locales; no se ofrece SUNAT como solución chilena."
+    },
+    "missing": [
+      "Móvil público",
+      "Verificar redes"
+    ],
+    "website_confirmed_absent": true
+  },
+  {
+    "id": "0b04e30b7012c1b9",
+    "identity_key": "0b04e30b7012c1b910e781c58795f3fb798c3ca05e1a946868900bea84515413",
+    "name": "[DEMO] Turismo Demo Pacífico",
+    "country": "CL",
+    "city": "Valparaíso",
+    "address": "Dirección ficticia · solo demostración",
+    "sector": "tourism",
+    "website": "",
+    "website_status": "unknown",
+    "socials": {},
+    "social_status": "unknown",
+    "contacts": [
+      {
+        "kind": "email",
+        "value": "hola@example.org",
+        "source": "https://example.com/demostracion/3",
+        "checked_at": "2026-12-22T22:14:10.361289+00:00",
+        "verification": "Publicado; entrega no verificada"
+      }
+    ],
+    "evidence": [
+      {
+        "kind": "business",
+        "url": "https://example.com/demostracion/3",
+        "label": "Fuente ficticia de demostración",
+        "excerpt": "Datos públicos asociados a [DEMO] Turismo Demo Pacífico",
+        "checked_at": "2026-12-22T22:14:10.361298+00:00"
+      }
+    ],
+    "status": "review",
+    "notes": "Negocio ficticio para demostrar la interfaz. No es un prospecto real.",
+    "size": "unknown",
+    "size_source": "",
+    "opening_date": "2026-11-15",
+    "opening_source": "https://example.com/demo",
+    "created_at": "2026-12-22T22:14:10.361300+00:00",
+    "updated_at": "2026-12-22T22:14:10.361301+00:00",
+    "research_notes": [],
+    "score": 62,
+    "coordinates": null,
+    "readiness": "Con contacto público",
+    "is_new_business": true,
+    "opportunity": "Web por verificar",
+    "recommendations": [
+      {
+        "id": "tourism",
+        "name": "Web para turismo",
+        "route": "/servicios/diseno-web-turismo",
+        "description": "Presentación de experiencias y recepción de consultas.",
+        "url": "https://www.myfriendinc.com/servicios/diseno-web-turismo",
+        "rationale": "Hipótesis por actividad y datos públicos; confirmar necesidad y presupuesto en conversación."
+      }
+    ],
+    "proposal": {
+      "summary": "Presentación de experiencias y recepción de consultas.",
+      "questions": [
+        "¿Cómo reciben actualmente consultas o pedidos?",
+        "¿Qué proceso les gustaría mejorar y quién lo gestiona?",
+        "¿Tienen una web o sistema que no figure en estas fuentes?"
+      ],
+      "draft": "Hola, equipo de [DEMO] Turismo Demo Pacífico. Soy de My Friend Inc. Vimos la información pública de [DEMO] Turismo Demo Pacífico en Valparaíso. Trabajamos en web para turismo. ¿Tiene sentido conversar para conocer cómo lo gestionan hoy y evaluar si podemos ayudar? Gracias.",
+      "caveat": "Propuesta orientativa. No afirma problemas internos ni garantiza resultados. En Chile, validar requisitos tributarios e integraciones locales; no se ofrece SUNAT como solución chilena."
+    },
+    "missing": [
+      "Móvil público",
+      "Verificar web",
+      "Verificar redes",
+      "Tamaño de empresa"
+    ]
+  },
+  {
+    "id": "18b2366ea1b280ca",
+    "identity_key": "18b2366ea1b280ca0444c4a15dfe0c609d1cca96a2455c6bf1837766e8e28e82",
+    "name": "[DEMO] Restaurante Ejemplo Jardín",
+    "country": "PE",
+    "city": "Arequipa",
+    "address": "Dirección ficticia · solo demostración",
+    "sector": "food",
+    "website": "https://example.net",
+    "website_status": "checked",
+    "socials": {},
+    "social_status": "unknown",
+    "contacts": [],
+    "evidence": [
+      {
+        "kind": "business",
+        "url": "https://example.com/demostracion/4",
+        "label": "Fuente ficticia de demostración",
+        "excerpt": "Datos públicos asociados a [DEMO] Restaurante Ejemplo Jardín",
+        "checked_at": "2026-12-22T22:14:10.361370+00:00"
+      }
+    ],
+    "status": "review",
+    "notes": "Negocio ficticio para demostrar la interfaz. No es un prospecto real.",
+    "size": "unknown",
+    "size_source": "",
+    "opening_date": "",
+    "opening_source": "",
+    "created_at": "2026-12-22T22:14:10.361373+00:00",
+    "updated_at": "2026-12-22T22:14:10.361375+00:00",
+    "research_notes": [],
+    "score": 43,
+    "coordinates": null,
+    "readiness": "Falta contacto",
+    "is_new_business": false,
+    "opportunity": "Explorar procesos y captación",
+    "recommendations": [
+      {
+        "id": "erp",
+        "name": "Software de gestión",
+        "route": "/software-gestion-negocios-peru",
+        "description": "Ventas, inventario y operación. Adaptación por país sujeta a evaluación.",
+        "url": "https://www.myfriendinc.com/software-gestion-negocios-peru",
+        "rationale": "Hipótesis por actividad y datos públicos; confirmar necesidad y presupuesto en conversación."
+      },
+      {
+        "id": "custom",
+        "name": "Software a medida",
+        "route": "/servicios/desarrollo-software-medida",
+        "description": "Procesos empresariales y flujos propios.",
+        "url": "https://www.myfriendinc.com/servicios/desarrollo-software-medida",
+        "rationale": "Hipótesis por actividad y datos públicos; confirmar necesidad y presupuesto en conversación."
+      }
+    ],
+    "proposal": {
+      "summary": "Ventas, inventario y operación. Adaptación por país sujeta a evaluación.",
+      "questions": [
+        "¿Cómo reciben actualmente consultas o pedidos?",
+        "¿Qué proceso les gustaría mejorar y quién lo gestiona?",
+        "¿Tienen una web o sistema que no figure en estas fuentes?"
+      ],
+      "draft": "Hola, equipo de [DEMO] Restaurante Ejemplo Jardín. Soy de My Friend Inc. Vimos la información pública de [DEMO] Restaurante Ejemplo Jardín en Arequipa. Trabajamos en software de gestión. ¿Tiene sentido conversar para conocer cómo lo gestionan hoy y evaluar si podemos ayudar? Gracias.",
+      "caveat": "Propuesta orientativa. No afirma problemas internos ni garantiza resultados. En Chile, validar requisitos tributarios e integraciones locales; no se ofrece SUNAT como solución chilena."
+    },
+    "missing": [
+      "Correo público",
+      "Móvil público",
+      "Verificar redes",
+      "Tamaño de empresa"
+    ]
+  },
+  {
+    "id": "b46181585705479c",
+    "identity_key": "b46181585705479c94e056403f2c3a9e161e71fa48ddddc6fb29c1164ffca1c9",
+    "name": "[DEMO] Estudio Demo Austral",
+    "country": "CL",
+    "city": "Concepción",
+    "address": "Dirección ficticia · solo demostración",
+    "sector": "professional",
+    "website": "https://example.com",
+    "website_status": "checked",
+    "socials": {},
+    "social_status": "unknown",
+    "contacts": [
+      {
+        "kind": "email",
+        "value": "contacto@example.net",
+        "source": "https://example.com/demostracion/5",
+        "checked_at": "2026-12-22T22:14:10.361430+00:00",
+        "verification": "Publicado; entrega no verificada"
+      }
+    ],
+    "evidence": [
+      {
+        "kind": "business",
+        "url": "https://example.com/demostracion/5",
+        "label": "Fuente ficticia de demostración",
+        "excerpt": "Datos públicos asociados a [DEMO] Estudio Demo Austral",
+        "checked_at": "2026-12-22T22:14:10.361440+00:00"
+      }
+    ],
+    "status": "review",
+    "notes": "Negocio ficticio para demostrar la interfaz. No es un prospecto real.",
+    "size": "unknown",
+    "size_source": "",
+    "opening_date": "",
+    "opening_source": "",
+    "created_at": "2026-12-22T22:14:10.361442+00:00",
+    "updated_at": "2026-12-22T22:14:10.361444+00:00",
+    "research_notes": [],
+    "score": 70,
+    "coordinates": null,
+    "readiness": "Con contacto público",
+    "is_new_business": false,
+    "opportunity": "Explorar procesos y captación",
+    "recommendations": [
+      {
+        "id": "custom",
+        "name": "Software a medida",
+        "route": "/servicios/desarrollo-software-medida",
+        "description": "Procesos empresariales y flujos propios.",
+        "url": "https://www.myfriendinc.com/servicios/desarrollo-software-medida",
+        "rationale": "Hipótesis por actividad y datos públicos; confirmar necesidad y presupuesto en conversación."
+      }
+    ],
+    "proposal": {
+      "summary": "Procesos empresariales y flujos propios.",
+      "questions": [
+        "¿Cómo reciben actualmente consultas o pedidos?",
+        "¿Qué proceso les gustaría mejorar y quién lo gestiona?",
+        "¿Tienen una web o sistema que no figure en estas fuentes?"
+      ],
+      "draft": "Hola, equipo de [DEMO] Estudio Demo Austral. Soy de My Friend Inc. Vimos la información pública de [DEMO] Estudio Demo Austral en Concepción. Trabajamos en software a medida. ¿Tiene sentido conversar para conocer cómo lo gestionan hoy y evaluar si podemos ayudar? Gracias.",
+      "caveat": "Propuesta orientativa. No afirma problemas internos ni garantiza resultados. En Chile, validar requisitos tributarios e integraciones locales; no se ofrece SUNAT como solución chilena."
+    },
+    "missing": [
+      "Móvil público",
+      "Verificar redes",
+      "Tamaño de empresa"
+    ]
+  }
+]

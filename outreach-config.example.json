@@ -1,0 +1,17 @@
+{
+  "sender": "contacto@myfriendinc.com",
+  "sender_name": "My Friend Inc.",
+  "provider": "Namecheap Private Email",
+  "smtp_host": "mail.privateemail.com",
+  "smtp_port": 465,
+  "smtp_security": "SSL/TLS",
+  "smtp_username": "contacto@myfriendinc.com",
+  "password_environment": "RADAR_SMTP_PASSWORD",
+  "whatsapp_new_contacts_per_day": 20,
+  "email_new_contacts_per_day": 20,
+  "prevent_same_day_cross_channel": true,
+  "timezone": "America/Lima",
+  "sending_enabled": false,
+  "require_approved_lead": true,
+  "human_takeover_pauses_bot": true
+}

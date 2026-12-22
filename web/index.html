@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#163e36"><title>Radar — My Friend Inc.</title><link rel="icon" href="/static/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/static/style.css"><script defer src="/static/app.js"></script></head>
+<body>
+<div class="app-shell">
+ <aside class="sidebar">
+  <a class="brand" href="/" aria-label="Radar inicio"><span class="brand-symbol">r<span></span></span><span>radar<small>BY MY FRIEND INC.</small></span></a>
+  <div class="workspace"><span class="workspace-icon">M</span><div>My Friend Inc.<small>Espacio comercial</small></div><span class="local-dot" title="Aplicación local"></span></div>
+  <p class="nav-label">PROSPECCIÓN</p>
+  <nav aria-label="Navegación principal">
+   <button class="nav-item active" data-view="leads"><span data-icon="grid"></span>Oportunidades<span class="nav-count" id="nav-count">0</span></button>
+   <button class="nav-item" data-view="jobs"><span data-icon="radar"></span>Investigaciones<span id="jobs-dot"></span></button>
+   <button class="nav-item" data-view="followup"><span data-icon="check"></span>Seguimiento</button>
+   <button class="nav-item" data-view="excluded"><span data-icon="shield"></span>Excluidos</button>
+  </nav>
+  <a class="nav-item" href="/crm">Conversaciones CRM ↗</a>
+  <p class="nav-label second">HERRAMIENTAS</p>
+  <nav aria-label="Herramientas"><button class="nav-item" data-action="import"><span data-icon="upload"></span>Importar negocios</button><button class="nav-item" data-view="settings"><span data-icon="settings"></span>Fuentes y ajustes</button></nav>
+  <div class="sidebar-note"><span data-icon="leaf"></span><strong>Mejores conversaciones.<br>Menos listas vacías.</strong><p>Datos públicos, fuentes visibles y tu criterio antes del contacto.</p></div>
+  <div class="sidebar-bottom"><span class="avatar">MF</span><div>Equipo comercial<small>Perú & Chile</small></div><button class="icon-btn" data-action="help" aria-label="Ayuda"><span data-icon="help"></span></button></div>
+ </aside>
+ <div class="main-shell">
+  <header class="topbar"><button class="icon-btn mobile-menu" data-action="menu" aria-label="Abrir menú"><span data-icon="menu"></span></button><div class="breadcrumb">Espacio comercial <span>/</span> <strong id="breadcrumb">Oportunidades</strong></div><div class="top-right"><span class="connection"><i></i><span id="connection-label">Local · conectando</span></span><span class="top-avatar">MF</span></div></header>
+  <main id="main">
+   <div class="page-heading"><div><div class="eyebrow">INTELIGENCIA COMERCIAL</div><h1 id="page-title">Tu próxima buena conversación.</h1><p id="page-subtitle">Encuentra negocios con una necesidad real. Revisa la evidencia antes de dar el siguiente paso.</p></div><div class="heading-actions"><button class="btn secondary" data-action="export"><span data-icon="download"></span>Exportar CSV</button><button class="btn primary" data-action="new-job"><span data-icon="plus"></span>Nueva investigación</button></div></div>
+   <div id="demo-banner" class="demo-banner" hidden><strong>Vista de demostración</strong><span>Negocios ficticios para explorar la interfaz. No son prospectos reales.</span><button data-action="exit-demo">Volver a mis datos <span>↗</span></button></div>
+   <section id="leads-view">
+    <div class="stats-grid" id="stats"></div>
+    <div class="section-bar"><div class="section-tabs"><button class="section-tab active" data-quick="">Todos los prospectos <span id="total-count">0</span></button><button class="section-tab" data-quick="contact">Con contacto</button><button class="section-tab" data-quick="approved">Aprobados</button></div><span class="updated-label" id="updated-label">Fuentes verificables</span></div>
+    <div class="filter-bar">
+     <label class="search-field"><span data-icon="search"></span><input id="search" placeholder="Buscar negocio, ciudad o contacto…" aria-label="Buscar prospectos"><kbd>/</kbd></label>
+     <label class="filter-select"><span data-icon="globe"></span><select id="country-filter" aria-label="País"><option value="">Ambos países</option><option value="PE">Perú</option><option value="CL">Chile</option></select></label>
+     <label class="filter-select"><select id="sector-filter" aria-label="Sector"><option value="">Todos los sectores</option></select></label>
+     <button class="btn filter-button" id="more-filters" data-action="filters"><span data-icon="sliders"></span>Filtros<span id="filter-count"></span></button>
+    </div>
+    <div class="extra-filters" id="extra-filters" hidden>
+     <label>Ciudad<input id="city-filter" placeholder="Cualquier ciudad"></label>
+     <label>Contacto<select id="contact-filter"><option value="">Todos</option><option value="email">Con correo público</option><option value="mobile">Con móvil público</option><option value="any">Con algún contacto</option><option value="missing">Falta contacto</option></select></label>
+     <label>Presencia digital<select id="presence-filter"><option value="">Cualquiera</option><option value="web">Con web antigua o no disponible</option><option value="web_outdated">Web antigua · con evidencia</option><option value="web_unavailable">Web no disponible</option><option value="web_pending">Web pendiente de revisión</option><option value="social_opportunity">Oportunidad en redes · documentada</option><option value="web_active">Excluidos · web vigente</option><option value="unknown_web">Web por verificar</option><option value="no_web">Sin web · confirmado</option><option value="no_social">Sin redes · confirmado</option></select></label>
+     <label>Tamaño documentado<select id="size-filter"><option value="">Cualquiera</option><option value="large">Grande · con fuente</option><option value="medium">Mediana · con fuente</option><option value="small">Pequeña · con fuente</option><option value="unknown">Sin verificar</option></select></label>
+     <label>Calidad de datos<select id="score-filter"><option value="">Cualquiera</option><option value="60">60 o más</option><option value="80">80 o más</option></select></label>
+     <label class="check-label"><input type="checkbox" id="new-filter">Apertura declarada ≤ 1 año</label><label class="check-label"><input type="checkbox" id="media-filter">Con imágenes publicadas</label><label class="check-label"><input type="checkbox" id="people-filter">Con nombres y cargos</label><button class="text-btn" data-action="clear-filters">Limpiar filtros</button>
+    </div>
+    <div class="results-layout" id="results-layout"><section class="lead-list" aria-label="Lista de prospectos"><div id="lead-table"></div><div class="pagination" id="pagination"></div></section><aside class="detail-panel" id="detail-panel" aria-label="Ficha del prospecto"></aside></div>
+    <footer class="data-footer"><span><span data-icon="shield"></span> Solo contactos comerciales publicados. Contacto desde el CRM, con revisión y aprobación.</span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">Datos © OpenStreetMap contributors · ODbL</a></footer>
+   </section>
+   <section id="jobs-view" hidden></section>
+   <section id="settings-view" hidden></section>
+  </main>
+ </div>
+</div>
+<dialog id="campaign-dialog" class="modal campaign-modal">
+ <form id="campaign-form"><header class="modal-header"><div class="modal-symbol"><span data-icon="radar"></span></div><button type="button" class="icon-btn" data-close aria-label="Cerrar"><span data-icon="x"></span></button></header><div class="eyebrow">UNA BÚSQUEDA CON CRITERIO</div><h2>¿Dónde está tu próximo cliente?</h2><p class="muted">Los bots investigan despacio, guardan las fuentes y te entregan negocios para revisar.</p>
+ <div class="form-grid"><label>País<select name="country" id="campaign-country"><option value="PE">Perú</option><option value="CL">Chile</option></select></label><label>Ciudad<select name="city" id="campaign-city"></select></label></div>
+ <label class="field-label">Sectores <small>Sin selección = todos</small></label><div class="sector-chips" id="campaign-sectors"></div>
+ <div class="form-grid three"><label>Negocios a revisar<input type="number" name="limit" min="1" max="40" value="10" required></label><label>Radio aproximado<select name="radius_km"><option value="2">2 km</option><option value="4" selected>4 km</option><option value="8">8 km</option><option value="15">15 km</option><option value="20">20 km</option></select></label><label>Pausa entre negocios<select name="delay_seconds"><option value="5">5 segundos</option><option value="15" selected>15 segundos</option><option value="30">30 segundos</option><option value="60">1 minuto</option></select></label></div>
+ <div class="source-notice"><span data-icon="leaf"></span><div><strong>Fuentes públicas · sin costo de API</strong><p>Fichas de OpenStreetMap y webs comerciales accesibles. La cobertura de correo y móvil depende de lo publicado.</p></div></div>
+ <label class="check-label optional-search"><input type="checkbox" name="web_search" id="campaign-web-search">Añadir búsqueda web de Brave <small id="brave-help">Requiere una clave propia opcional</small></label>
+ <label>Repetir esta investigación<select name="schedule_hours"><option value="0">Solo esta vez</option><option value="24">Cada día, mientras la aplicación esté abierta</option><option value="168">Cada semana, mientras la aplicación esté abierta</option></select></label>
+ <p class="form-error" id="campaign-error" role="alert"></p><footer class="modal-footer"><span><span data-icon="shield"></span> Sin contacto automático</span><button type="submit" class="btn primary" id="start-research">Iniciar investigación <span data-icon="arrow"></span></button></footer></form>
+</dialog>
+<dialog id="import-dialog" class="modal"><header class="modal-header"><div class="modal-symbol"><span data-icon="upload"></span></div><button class="icon-btn" data-close aria-label="Cerrar"><span data-icon="x"></span></button></header><div class="eyebrow">TUS FUENTES, EN UN SOLO LUGAR</div><h2>Importar negocios</h2><p class="muted">CSV de hasta 500 filas. Cada negocio necesita nombre, ciudad, sector y una URL pública como fuente.</p><div class="form-grid"><label>País de este archivo<select id="import-country"><option value="PE">Perú</option><option value="CL">Chile</option></select></label><a class="btn secondary template-link" href="/api/import-template">Descargar plantilla <span data-icon="download"></span></a></div><label class="upload-zone"><span data-icon="upload"></span><strong>Selecciona tu archivo CSV</strong><small>Separado por comas, punto y coma o tabulaciones</small><input type="file" id="import-file" accept=".csv,text/csv"></label><p class="muted small">Sectores válidos: hotel, tourism, health, retail, food, professional, construction, education, beauty, automotive, logistics, pets. No se deduce el tamaño sin una fuente declarada.</p><div id="import-preview"></div><p id="import-error" class="form-error" role="alert"></p><footer class="modal-footer"><span id="import-file-label">Ningún archivo seleccionado</span><button class="btn primary" id="import-confirm" disabled>Revisar archivo</button></footer></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+</body></html>
